@@ -1,0 +1,52 @@
+{
+  "siteName": "Andrew's Archive",
+  "name": "Andrew Nguyen",
+  "tagline": "Computer Engineering + Management @ UMN",
+  "intro": "I'm from Eden Prairie, Minnesota.",
+  "portrait": "assets/profile/me.webp",
+  "resume": "",
+  "contact": [
+    {
+      "id": "email",
+      "label": "Email",
+      "value": "andrewnguyenedenprairie@gmail.com",
+      "url": "mailto:andrewnguyenedenprairie@gmail.com",
+      "icon": "mdi:email"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "value": "andrew-nguyenep",
+      "url": "https://www.linkedin.com/in/andrew-nguyenep",
+      "icon": "mdi:linkedin"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "value": "andywynn1",
+      "url": "https://github.com/andywynn1",
+      "icon": "mdi:github"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "value": "21andrewnguyen",
+      "url": "https://www.instagram.com/21andrewnguyen/",
+      "icon": "mdi:instagram"
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "value": "andrew.nguyen17",
+      "url": "https://www.tiktok.com/@andrew.nguyen17",
+      "icon": "simple-icons:tiktok"
+    },
+    {
+      "id": "website",
+      "label": "Website",
+      "value": "",
+      "url": "",
+      "icon": "mdi:web"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "currently": {
+    "label": "Currently",
+    "featuredId": "kronfeld",
+    "nextId": "blue-origin",
+    "nextLabel": "Next up"
+  },
+  "education": {
+    "label": "Education"
+  },
+  "personal": {
+    "label": "Personal",
+    "caption": "On repeat",
+    "albums": [
+      {
+        "title": "C",
+        "artist": "Lucy Bedroque",
+        "artwork": "assets/albums/c.webp"
+      },
+      {
+        "title": "Mojabi Ghost",
+        "artist": "Tainy & Bad Bunny",
+        "artwork": "assets/albums/data.jpg"
+      },
+      {
+        "title": "New Jeans",
+        "artist": "NewJeans",
+        "artwork": "assets/albums/newjeans.jpg"
+      }
+    ]
+  }
+}

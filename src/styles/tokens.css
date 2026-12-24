@@ -1,0 +1,16 @@
+/* Every color and font on the site is defined here. */
+@theme {
+  --color-*: initial;
+  --color-navy: #1f3158;
+  --color-slate: #5d7398;
+  --color-ivory: #faf6ec;
+  --color-cream: #f0e8d3;
+  --color-tan: #cbb995;
+  --color-coral: #c4563f;
+  --color-ink: #17213a;
+  --color-white: #fffdf8;
+
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-sans: 'Instrument Sans Variable', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}

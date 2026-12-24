@@ -1,0 +1,34 @@
+[
+  {
+    "id": "about",
+    "label": "About",
+    "path": "/about",
+    "note": "Who I am",
+    "image": "assets/profile/about-header.webp",
+    "focus": "50% 24%"
+  },
+  {
+    "id": "experience",
+    "label": "Experience",
+    "path": "/experience",
+    "note": "Work and research",
+    "image": "assets/experience/experience-header-wide.webp",
+    "focus": "50% 28%"
+  },
+  {
+    "id": "portfolio",
+    "label": "Portfolio",
+    "path": "/portfolio",
+    "note": "Projects",
+    "image": "assets/projects/shared/portfolio-header.webp",
+    "focus": "50% 55%"
+  },
+  {
+    "id": "contact",
+    "label": "Contact",
+    "path": "/contact",
+    "note": "Say hello",
+    "image": "assets/branding/contact-header.webp",
+    "focus": "50% 30%"
+  }
+]

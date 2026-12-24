@@ -1,0 +1,39 @@
+[
+  {
+    "id": "music",
+    "title": "Music",
+    "text": "I love every genre of music and my favorite artist is Lucy Bedroque.",
+    "image": "assets/interests/replay.webp",
+    "focus": "50% 0%"
+  },
+  {
+    "id": "snowboarding",
+    "title": "Snowboarding",
+    "text": "I really like to snowboard in the winter.",
+    "image": "assets/interests/snowboarding.webp"
+  },
+  {
+    "id": "football",
+    "title": "Football",
+    "text": "American football is my favorite sport and I still play flag football in California during the summer. My favorite player is Bryce Young.",
+    "image": "assets/interests/football.webp"
+  },
+  {
+    "id": "lifting",
+    "title": "Weightlifting",
+    "text": "I used to powerlift, and now I lift to stay in shape.",
+    "image": "assets/interests/weightlifting.webp"
+  },
+  {
+    "id": "brawl-stars",
+    "title": "Games",
+    "text": "I like to play Brawl Stars and Krillion with my friends.",
+    "image": "assets/interests/brawl-stars.webp"
+  },
+  {
+    "id": "food",
+    "title": "Food",
+    "text": "My favorite food in the world is street tacos yum yum yum.",
+    "image": "assets/interests/food.webp"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "placeholdersPerDiscipline": 3,
+  "disciplines": [
+    {
+      "id": "ee",
+      "label": "EE",
+      "name": "Electrical Engineering"
+    },
+    {
+      "id": "cs",
+      "label": "CS",
+      "name": "Computer Science"
+    },
+    {
+      "id": "physics",
+      "label": "Physics",
+      "name": "Physics"
+    },
+    {
+      "id": "statistics",
+      "label": "Statistics",
+      "name": "Statistics"
+    },
+    {
+      "id": "interdisciplinary",
+      "label": "Interdisciplinary",
+      "name": "Interdisciplinary"
+    }
+  ],
+  "projects": []
+}

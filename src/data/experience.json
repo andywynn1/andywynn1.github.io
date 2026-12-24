@@ -1,0 +1,77 @@
+[
+  {
+    "id": "blue-origin",
+    "organization": "Blue Origin",
+    "role": "Guidance, Navigation & Controls (GNC) Intern",
+    "group": "professional",
+    "start": "Summer 2027",
+    "end": "",
+    "location": "Seattle, WA",
+    "summary": "",
+    "contributions": [],
+    "logo": "assets/branding/blue.jpeg",
+    "links": []
+  },
+  {
+    "id": "kronfeld",
+    "organization": "Kronfeld Motors",
+    "role": "Embedded Software Engineering Intern",
+    "group": "professional",
+    "start": "Jan 2027",
+    "end": "Present",
+    "location": "Richfield, MN",
+    "summary": "",
+    "contributions": [],
+    "logo": "assets/branding/kronfeld.jpeg",
+    "links": []
+  },
+  {
+    "id": "northstar",
+    "organization": "Northstar Advanced Robotics",
+    "role": "Computer Vision Engineer",
+    "group": "technical",
+    "start": "Sept 2026",
+    "end": "Present",
+    "location": "Minneapolis, MN",
+    "summary": "",
+    "contributions": [
+      "Restructured a C++ armor-plate detection and tracking pipeline for an NVIDIA Jetson running Linux, adding TensorRT inference, multithreading and a modular file structure.",
+      "Swapped the detection model and wrote benchmark scripts to measure latency and throughput across pipeline changes.",
+      "Reviewed open-source vision code from international teams and compared their detection, tracking and aim-prediction architectures."
+    ],
+    "logo": "assets/branding/northstar-logo.png",
+    "links": []
+  },
+  {
+    "id": "posm",
+    "organization": "Photonics and Optical Sciences at Minnesota (POSM)",
+    "role": "Electronics Researcher",
+    "group": "research",
+    "start": "May 2026",
+    "end": "Present",
+    "location": "Minneapolis, MN",
+    "summary": "",
+    "contributions": [
+      "Calculated electro-optic cavity FSR and high-voltage drive requirements for a Fabry-Pérot shutter, then designed schematics and PCB layouts for the PZT driver, H-bridge, power supply and sensing circuits.",
+      "Designed the schematic and PCB layout for a modular diagnostic node that samples optical power and full-Stokes polarization projections.",
+      "Troubleshot and validated hardware during board bring-up with an FPGA-based SPI readout."
+    ],
+    "logo": "assets/branding/posm-logo.png",
+    "links": []
+  },
+  {
+    "id": "ulpdl",
+    "organization": "Ultrafast Laser & Plasma Diagnostic Lab",
+    "role": "Undergraduate Research Assistant",
+    "group": "research",
+    "start": "Sept 2026",
+    "end": "Present",
+    "location": "Minneapolis, MN",
+    "summary": "",
+    "contributions": [
+      "Developed a Python forward model of sum-frequency phase matching in a BBO crystal with Monte Carlo uncertainty propagation, to predict converted Raman signal and signal-to-noise ratio versus crystal angle ahead of experimental validation."
+    ],
+    "logo": "assets/branding/umn.jpeg",
+    "links": []
+  }
+]
