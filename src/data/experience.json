@@ -34,11 +34,7 @@
     "end": "Present",
     "location": "Minneapolis, MN",
     "summary": "",
-    "contributions": [
-      "Restructured a C++ armor-plate detection and tracking pipeline for an NVIDIA Jetson running Linux, adding TensorRT inference, multithreading and a modular file structure.",
-      "Swapped the detection model and wrote benchmark scripts to measure latency and throughput across pipeline changes.",
-      "Reviewed open-source vision code from international teams and compared their detection, tracking and aim-prediction architectures."
-    ],
+    "contributions": [],
     "logo": "assets/branding/northstar-logo.png",
     "links": []
   },
@@ -51,11 +47,7 @@
     "end": "Present",
     "location": "Minneapolis, MN",
     "summary": "",
-    "contributions": [
-      "Calculated electro-optic cavity FSR and high-voltage drive requirements for a Fabry-Pérot shutter, then designed schematics and PCB layouts for the PZT driver, H-bridge, power supply and sensing circuits.",
-      "Designed the schematic and PCB layout for a modular diagnostic node that samples optical power and full-Stokes polarization projections.",
-      "Troubleshot and validated hardware during board bring-up with an FPGA-based SPI readout."
-    ],
+    "contributions": [],
     "logo": "assets/branding/posm-logo.png",
     "links": []
   },
@@ -68,9 +60,7 @@
     "end": "Present",
     "location": "Minneapolis, MN",
     "summary": "",
-    "contributions": [
-      "Developed a Python forward model of sum-frequency phase matching in a BBO crystal with Monte Carlo uncertainty propagation, to predict converted Raman signal and signal-to-noise ratio versus crystal angle ahead of experimental validation."
-    ],
+    "contributions": [],
     "logo": "assets/branding/umn.jpeg",
     "links": []
   }
