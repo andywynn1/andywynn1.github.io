@@ -47,6 +47,7 @@ An empty or broken path shows a labelled tile. Leave unknown text as `""`.
 
 `"tier": "featured"` gives it a star and pins it first. With no real projects in a tab, "Project Slot 01" holds the star.
 
+`disciplines` takes any mix of `ee`, `cs`, `physics`, `statistics` and `misc`.
 It appears in every listed discipline, and each one shows one fewer "Coming Soon" slot.
 
 ### Resume

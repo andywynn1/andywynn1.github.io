@@ -22,10 +22,47 @@
       "name": "Statistics"
     },
     {
-      "id": "interdisciplinary",
-      "label": "Interdisciplinary",
-      "name": "Interdisciplinary"
+      "id": "misc",
+      "label": "Misc",
+      "name": "Misc"
     }
   ],
-  "projects": []
+  "projects": [
+  {
+    "id": "1",
+    "title": "Test Project",
+    "disciplines": ["physics", "statistics"],
+    "tier": "featured",
+    "year": "2026",
+    "description": "One line for the card",
+    "overview": "overview goes here",
+    "problem": "problem statement goes here",
+    "contributions": ["First thing I did", "Second thing"],
+    "implementation": "here here",
+    "technologies": ["Python"],
+    "results": [],
+    "image": "assets/projects/physics/my-project/cover.webp",
+    "gallery": [],
+    "github": "",
+    "externalLinks": []
+  },
+   {
+    "id": "2",
+    "title": "Test Project 2",
+    "disciplines": ["ee", "cs"],
+    "tier": "standard",
+    "year": "2026",
+    "description": "One line for the card",
+    "overview": "overview goes here",
+    "problem": "problem statement goes here",
+    "contributions": ["First", "Second"],
+    "implementation": "here here here",
+    "technologies": ["Python", "SQL"],
+    "results": ["Result 1", "Result 2"],
+    "image": "assets/projects/physics/my-project/cover.webp",
+    "gallery": [],
+    "github": "",
+    "externalLinks": []
+  }
+]
 }
