@@ -34,7 +34,7 @@
       "disciplines": [
         "cs"
       ],
-      "tier": "featured",
+      "tier": "standard",
       "year": "2026",
       "description": "Player tracking and team ID from drone footage of flag football.",
       "overview": "XFlagCV detects and tracks players in drone video of flag football, assigns each one to a team and outputs labeled video. It is hard footage: teammates wear identical jerseys, players bunch up and the drone moves. The stitching experiments were my course project for CSCI 4511W (Intro to AI).",
@@ -68,8 +68,7 @@
       "id": "brevia",
       "title": "Brevia",
       "disciplines": [
-        "ee",
-        "cs"
+        "ee"
       ],
       "tier": "standard",
       "year": "2026",
@@ -106,8 +105,7 @@
       "id": "tetris",
       "title": "Handheld Tetris",
       "disciplines": [
-        "ee",
-        "cs"
+        "ee"
       ],
       "tier": "standard",
       "year": "2026",
@@ -162,6 +160,7 @@
       "disciplines": [
         "cs"
       ],
+      "tier": "featured",
       "year": "In progress"
     },
     {
