@@ -30,6 +30,7 @@ export default function Portfolio() {
           <span className="meta border border-dashed border-cream px-4 py-3">Resume coming soon</span>
         )}
       </div>
+      {projectsFor(active.id).length === 0 && <p className="meta mt-4">Nothing here yet.</p>}
       <motion.div key={active.id} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }}
         className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {projectsFor(active.id).map((p) => <ProjectCard key={p.id} project={p} tab={active.id} />)}

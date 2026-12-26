@@ -1,5 +1,5 @@
 {
-  "placeholdersPerDiscipline": 3,
+  "placeholdersPerDiscipline": 0,
   "disciplines": [
     {
       "id": "ee",
@@ -28,41 +28,178 @@
     }
   ],
   "projects": [
-  {
-    "id": "1",
-    "title": "Test Project",
-    "disciplines": ["physics", "statistics"],
-    "tier": "featured",
-    "year": "2026",
-    "description": "One line for the card",
-    "overview": "overview goes here",
-    "problem": "problem statement goes here",
-    "contributions": ["First thing I did", "Second thing"],
-    "implementation": "here here",
-    "technologies": ["Python"],
-    "results": [],
-    "image": "assets/projects/physics/my-project/cover.webp",
-    "gallery": [],
-    "github": "",
-    "externalLinks": []
-  },
-   {
-    "id": "2",
-    "title": "Test Project 2",
-    "disciplines": ["ee", "cs"],
-    "tier": "standard",
-    "year": "2026",
-    "description": "One line for the card",
-    "overview": "overview goes here",
-    "problem": "problem statement goes here",
-    "contributions": ["First", "Second"],
-    "implementation": "here here here",
-    "technologies": ["Python", "SQL"],
-    "results": ["Result 1", "Result 2"],
-    "image": "assets/projects/physics/my-project/cover.webp",
-    "gallery": [],
-    "github": "",
-    "externalLinks": []
-  }
-]
+    {
+      "id": "xflagcv",
+      "title": "XFlagCV",
+      "disciplines": [
+        "cs"
+      ],
+      "tier": "featured",
+      "year": "2026",
+      "description": "Player tracking and team ID from drone footage of flag football.",
+      "overview": "XFlagCV detects and tracks players in drone video of flag football, assigns each one to a team and outputs labeled video. It is hard footage: teammates wear identical jerseys, players bunch up and the drone moves. The stitching experiments were my course project for CSCI 4511W (Intro to AI).",
+      "problem": "",
+      "contributions": [
+        "Trained a custom YOLO11 player detector on hand-annotated drone footage and tracked players with BoT-SORT.",
+        "Built team assignment from one pre-snap frame using SigLIP embeddings, UMAP and KMeans (through the roboflow/sports toolkit), and split tracks where the team vote flips.",
+        "Wrote a stitching step that reconnects broken player IDs, and compared greedy, Hungarian, min-cost flow and CP-SAT solvers on hand-labeled clips."
+      ],
+      "implementation": "Detection and tracking run on every frame. Team assignment runs once on a pre-snap frame and locks each track's team. Stitching runs at the end and links broken tracks using position, time and team.",
+      "results": [
+        "Stitching raised mean IDF1 from 0.737 to 0.829 on four labeled clips, and cut ID switches from 12.8 to 9.2.",
+        "Player detector: 93.3% mAP@50."
+      ],
+      "technologies": [
+        "Python",
+        "YOLO11",
+        "BoT-SORT",
+        "OpenCV"
+      ],
+      "image": "assets/projects/cs/xflag.gif",
+      "gallery": [
+        "assets/projects/cs/xflag-pipeline.gif",
+        "assets/projects/cs/xflag-teams.png",
+        "assets/projects/cs/xflag-flowchart.png"
+      ],
+      "github": "https://github.com/andywynn1/XFlagCV",
+      "externalLinks": []
+    },
+    {
+      "id": "brevia",
+      "title": "Brevia",
+      "disciplines": [
+        "ee",
+        "cs"
+      ],
+      "tier": "standard",
+      "year": "2026",
+      "description": "A PIC24 breath alcohol detector that gives a result in 6 seconds.",
+      "overview": "Brevia was my final project for EE 2361 (Intro to Microcontrollers). A MQ-3 gas sensor feeds a PIC24, the firmware filters the signal and finds the breath peak, and a color screen shows the category. It gives a relative estimate and is not a real BAC measurement.",
+      "contributions": [
+        "Wrote a two-state Kalman filter in Q15 fixed point that runs on every sample and predicts the sensor's peak 6 seconds into a blow.",
+        "Built the screen driver, interface and state machine that handle warm-up, baseline, blow, result and clearing.",
+        "Added UART logging and Python analysis scripts to measure latency and compare predictions with real peaks.",
+        "Wired and brought up the hardware."
+      ],
+      "implementation": "PIC24FJ64GA002 sampling the sensor at 100 Hz from a timer interrupt, an ILI9341 SPI screen, a buzzer and one button. Everything is powered from a CP2102 USB board, which also carries the logs.",
+      "results": [
+        "Result in 6 seconds instead of 20.",
+        "Filter update finished 24 us after interrupt entry, about 0.24% of the 10 ms sample period, with no dropped samples.",
+        "Prediction accuracy is mixed: close on small rises, low when the peak arrives after the 6 second cutoff."
+      ],
+      "technologies": [
+        "C",
+        "MPLAB X",
+        "Kalman filter",
+        "SPI",
+        "UART"
+      ],
+      "image": "assets/projects/ee/brevia.webp",
+      "gallery": [
+        "assets/projects/ee/brevia-ui.webp",
+        "assets/projects/ee/brevia-wiring.webp",
+        "assets/projects/ee/brevia-calibration.webp"
+      ],
+      "github": "https://github.com/andywynn1/Brevia"
+    },
+    {
+      "id": "tetris",
+      "title": "Handheld Tetris",
+      "disciplines": [
+        "ee",
+        "cs"
+      ],
+      "tier": "standard",
+      "year": "2026",
+      "description": "Tetris on a Raspberry Pi Pico with a small screen and buttons.",
+      "overview": "A handheld Tetris game on a Raspberry Pi Pico, written in CircuitPython and working on a breadboard. I also designed a PCB for it, which has not been made.",
+      "contributions": [
+        "Wrote the game logic in CircuitPython.",
+        "Wired the Pico, ILI9341 screen, six buttons and buzzer on a breadboard.",
+        "Drew the schematic and PCB layout in KiCad."
+      ],
+      "technologies": [
+        "CircuitPython",
+        "Raspberry Pi Pico",
+        "KiCad"
+      ],
+      "image": "assets/projects/ee/tetris.png"
+    },
+    {
+      "id": "website",
+      "title": "Andrew's Archive",
+      "disciplines": [
+        "cs"
+      ],
+      "tier": "standard",
+      "year": "2026",
+      "description": "This site.",
+      "overview": "My personal site showcasing my projects, interests, and background.",
+      "contributions": [
+        "Chose the look, page structure and transitions, and revised them by walking through the site.",
+        "Wrote the personal content and picked the photos."
+      ],
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Tailwind"
+      ],
+      "image": "assets/projects/cs/personalsite-card.webp",
+      "github": "https://github.com/andywynn1/andywynn1.github.io"
+    },
+    {
+      "id": "fastbreak",
+      "title": "Fastbreak",
+      "disciplines": [
+        "cs",
+        "ee"
+      ],
+      "year": "In progress"
+    },
+    {
+      "id": "velaire",
+      "title": "Velaire",
+      "disciplines": [
+        "cs"
+      ],
+      "year": "In progress"
+    },
+    {
+      "id": "ulpdl",
+      "title": "ULPDL",
+      "disciplines": [
+        "physics",
+        "statistics"
+      ],
+      "year": "In progress"
+    },
+    {
+      "id": "posm-polarimeter",
+      "title": "POSM Polarimeter",
+      "disciplines": [
+        "ee",
+        "statistics"
+      ],
+      "year": "In progress"
+    },
+    {
+      "id": "posm-shutter",
+      "title": "POSM Shutter",
+      "disciplines": [
+        "ee"
+      ],
+      "year": "In progress"
+    },
+    {
+      "id": "nsbe-honeywell",
+      "title": "NSBE x Honeywell Ideathon",
+      "disciplines": [
+        "misc"
+      ],
+      "year": "2026",
+      "description": "Won first place.",
+      "overview": "An ideathon run by NSBE and Honeywell. My partner Dany and I won first place.",
+      "image": "assets/projects/misc/nsbe.png"
+    }
+  ]
 }

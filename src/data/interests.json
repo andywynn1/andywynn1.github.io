@@ -2,7 +2,7 @@
   {
     "id": "music",
     "title": "Music",
-    "text": "I love every genre of music and my favorite artist is Lucy Bedroque.",
+    "text": "I listen to every genre of music (no cliche) and my favorite artist is Lucy Bedroque.",
     "image": "assets/interests/replay.webp",
     "focus": "50% 0%"
   },
@@ -15,7 +15,7 @@
   {
     "id": "football",
     "title": "Football",
-    "text": "American football is my favorite sport and I still play flag football in California during the summer. My favorite player is Bryce Young.",
+    "text": "American football is my favorite sport and my favorite players are Bryce Young and Anthony Richardson.",
     "image": "assets/interests/football.webp"
   },
   {
