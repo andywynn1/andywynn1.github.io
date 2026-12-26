@@ -134,8 +134,7 @@
       "description": "This site.",
       "overview": "My personal site showcasing my projects, interests, and background.",
       "contributions": [
-        "Chose the look, page structure and transitions, and revised them by walking through the site.",
-        "Wrote the personal content and picked the photos."
+        "Designed UI, page structure and transitions."
       ],
       "technologies": [
         "React",
@@ -152,6 +151,7 @@
         "cs",
         "ee"
       ],
+      "tier": "featured",
       "year": "In progress"
     },
     {
@@ -170,6 +170,7 @@
         "physics",
         "statistics"
       ],
+      "tier": "featured",
       "year": "In progress"
     },
     {
