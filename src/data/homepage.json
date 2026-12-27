@@ -10,10 +10,10 @@
   },
   "personal": {
     "label": "Personal",
-    "caption": "On repeat",
+    "caption": "Currently on repeat",
     "albums": [
       {
-        "title": "C",
+        "title": "Erase Your Social",
         "artist": "Lucy Bedroque",
         "artwork": "assets/albums/c.webp"
       },
@@ -23,7 +23,7 @@
         "artwork": "assets/albums/data.jpg"
       },
       {
-        "title": "New Jeans",
+        "title": "Hurt",
         "artist": "NewJeans",
         "artwork": "assets/albums/newjeans.jpg"
       }

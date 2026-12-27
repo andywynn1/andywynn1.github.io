@@ -5,7 +5,7 @@ import Picture from '../shared/Picture'
 import type { Project } from '../../types/content'
 
 export default function ProjectCard({ project: p, tab }: { project: Project; tab: string }) {
-  const starred = p.tier === 'featured'
+  const starred = p.featured.includes(tab)
   return (
     <Link to={`/portfolio/${p.slug}`} state={{ tab }}
       className={`group relative block bg-cream text-ink transition-transform hover:-translate-y-1 focus-visible:-translate-y-1`}>

@@ -34,7 +34,6 @@
       "disciplines": [
         "cs"
       ],
-      "tier": "standard",
       "year": "2026",
       "description": "Player tracking and team ID from drone footage of flag football.",
       "overview": "XFlagCV detects and tracks players in drone video of flag football, assigns each one to a team and outputs labeled video. It is hard footage: teammates wear identical jerseys, players bunch up and the drone moves. The stitching experiments were my course project for CSCI 4511W (Intro to AI).",
@@ -70,7 +69,6 @@
       "disciplines": [
         "ee"
       ],
-      "tier": "standard",
       "year": "2026",
       "description": "A PIC24 breath alcohol detector that gives a result in 6 seconds.",
       "overview": "Brevia was my final project for EE 2361 (Intro to Microcontrollers). A MQ-3 gas sensor feeds a PIC24, the firmware filters the signal and finds the breath peak, and a color screen shows the category. It gives a relative estimate and is not a real BAC measurement.",
@@ -107,7 +105,6 @@
       "disciplines": [
         "ee"
       ],
-      "tier": "standard",
       "year": "2026",
       "description": "Tetris on a Raspberry Pi Pico with a small screen and buttons.",
       "overview": "A handheld Tetris game on a Raspberry Pi Pico, written in CircuitPython and working on a breadboard. I also designed a PCB for it, which has not been made.",
@@ -129,7 +126,6 @@
       "disciplines": [
         "cs"
       ],
-      "tier": "standard",
       "year": "2026",
       "description": "This site.",
       "overview": "My personal site showcasing my projects, interests, and background.",
@@ -151,8 +147,10 @@
         "cs",
         "ee"
       ],
-      "tier": "featured",
-      "year": "In progress"
+      "year": "In progress",
+      "featured": [
+        "ee"
+      ]
     },
     {
       "id": "velaire",
@@ -160,8 +158,10 @@
       "disciplines": [
         "cs"
       ],
-      "tier": "featured",
-      "year": "In progress"
+      "year": "In progress",
+      "featured": [
+        "cs"
+      ]
     },
     {
       "id": "ulpdl",
@@ -170,8 +170,11 @@
         "physics",
         "statistics"
       ],
-      "tier": "featured",
-      "year": "In progress"
+      "year": "In progress",
+      "featured": [
+        "physics",
+        "statistics"
+      ]
     },
     {
       "id": "posm-polarimeter",

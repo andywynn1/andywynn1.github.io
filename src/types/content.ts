@@ -28,10 +28,10 @@ export interface Experience {
   contributions: string[]; logo: string; links: Link[]
 }
 export interface Discipline { id: string; label: string; name: string }
-export type Tier = 'featured' | 'standard'
 export interface Project {
   id: string; slug: string; title: string; description: string; overview: string
-  problem: string; disciplines: string[]; tier: Tier; year: string; image: string
+  problem: string; disciplines: string[]; /** Disciplines where this project is starred and pinned first. */
+  featured: string[]; year: string; image: string
   technologies: string[]; contributions: string[]; implementation: string
   results: string[]; gallery: string[]; github: string; externalLinks: Link[]
   placeholder: boolean
