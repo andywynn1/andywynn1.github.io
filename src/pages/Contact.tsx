@@ -1,11 +1,8 @@
-import { Icon, addCollection } from '@iconify/react'
+import { Icon } from '@iconify/react'
 import SectionPage from '../components/layout/SectionPage'
 import { asset } from '../components/shared/asset'
 import { profile } from '../data'
-import icons from '../data/icons.json'
-
-// Bundled so these show without a network call. Other Iconify names load online.
-icons.forEach((set) => addCollection(set as unknown as Parameters<typeof addCollection>[0]))
+import '../components/shared/icons'
 
 export default function Contact() {
   return (
